@@ -2,20 +2,20 @@
 
 ## Projeto Disciplina: Projeto Integrador
 
-### 🎯 Objetivo
+###  Objetivo
 Desenvolvimento do frontend para sistema de gestão de produtos e fornecedores.
 
-### 📦 Funcionalidades
+###  Funcionalidades
 - [ ] Página de Produto (CRUD)
 - [ ] Página de Fornecedor (CRUD)
 - [ ] Página de Associação Produto/Fornecedor (Relação N:N)
 
-### 🛠️ Tecnologias
+###  Tecnologias
 - React.js
 - Axios (para consumo da API)
 - React Router (navegação entre páginas)
 
-### 🚀 Como executar
+###  Como executar
 ```bash
 npm install
 npm start
